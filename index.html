@@ -1,16 +1,30 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OrbitGrade</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;display:grid;place-items:center;min-height:100vh;background:#0b1020;color:#f5f7ff;text-align:center;padding:2rem}main{max-width:42rem}h1{font-size:3rem;margin:0 0 1rem}p{opacity:.85;line-height:1.6}</style>
-</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitGrade: agent payment evaluation on Stellar</title>
+<link rel="stylesheet" href="styles.css"></head>
 <body>
+<header><h1>OrbitGrade</h1><p>An agent pays 1 testnet XLM for one evaluation. The payment memo binds the exact request, replay is refused, and every score carries a plain reason.</p></header>
 <main>
-<h1>OrbitGrade</h1>
-<p>Built for Stellar Hacks: Full Orbit on DoraHacks.</p>
-<p>Project in progress — see the GitHub repository for updates.</p>
+<section class="card"><h2>Live Stellar testnet</h2><p id="chain">Checking Horizon…</p>
+<p>Recorded proof payment: <a id="proofLink" href="#">loading</a></p>
+<button id="verifyProof">Verify the recorded payment again</button> <span id="proofResult"></span></section>
+<section class="card"><h2>Judge route</h2><p>Press the button. Two real model candidates are graded on four auditable tasks. Then audit any row and export the receipt.</p>
+<button id="loadRun">Load the recorded live run</button>
+<div id="results"></div>
+<button id="exportBtn" disabled>Export receipt JSON</button></section>
+<section class="card"><h2>Grade your own agent answers</h2>
+<p>Paste answers, get a quote with its memo hash, pay 1 testnet XLM to the seller with that hash memo, then paste the transaction hash. OrbitGrade verifies payer, destination, amount, memo binding and freshness on Horizon before grading. A transaction hash can be claimed once.</p>
+<div id="ownForm"></div>
+<label>Buyer public key <input id="buyer" size="56" placeholder="G…"></label>
+<button id="quoteBtn">Create quote</button><pre id="quote"></pre>
+<label>Transaction hash <input id="txhash" size="66" placeholder="64 hex characters"></label>
+<button id="payGradeBtn">Verify payment and grade</button>
+<div id="ownResults"></div></section>
+<section class="card"><h2>Honest limits</h2><ul>
+<li>Testnet only. Testnet XLM has no monetary value.</li>
+<li>The rubric is deterministic. It proves format, grounding, refusal and number checks. It does not prove open ended quality.</li>
+<li>Replay protection in this browser build is local storage. A production seller needs a shared store with atomic claims.</li>
+<li>Pre existing work disclosure: the evaluation methodology reuses ideas from Sherif evalforge work. All OrbitGrade code was written during this hackathon.</li></ul></section>
 </main>
-</body>
-</html>
+<script type="module" src="app.js"></script>
+</body></html>

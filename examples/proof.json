@@ -1,0 +1,15 @@
+{
+  "network": "stellar testnet",
+  "buyer": "GAONVK5DPGAJNF6WZD6AVTEENVZLR3SX7TE3W5YU3XW5DJOT367PZSUC",
+  "seller": "GAAZTL4UMVYLN7Q4IOJPCS73M2ESO3T53MNC3SZPZLVH5DGXJES66HZ3",
+  "priceXlm": "1.0000000",
+  "request": {
+    "task": "grade four agent answers",
+    "answer": "recorded run",
+    "nonce": "orbit2026proof"
+  },
+  "memoHashHex": "cc895a9f4a7523d54168d59fb1755f3ddf879442783c0c023c5b1252e9d185ea",
+  "txHash": "24610e37c1a801af42f8927b72319f32403476aac133639ce4bab12b5297c10d",
+  "ledger": 6261008,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/24610e37c1a801af42f8927b72319f32403476aac133639ce4bab12b5297c10d"
+}
