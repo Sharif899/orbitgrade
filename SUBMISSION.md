@@ -8,7 +8,7 @@ Submission deadline: 2026/12/29 21:00 UTC+1
 
 - Name: OrbitGrade
 - GitHub (public, open source): https://github.com/Sharif899/orbitgrade
-- Live demo (Vercel): to be confirmed after deployment finishes
+- Live demo (Vercel): https://orbitgrade.vercel.app
 - One-line description: TODO — describe what OrbitGrade does and who it is for.
 
 ## What it does
@@ -23,11 +23,11 @@ TODO — problem, solution, and how it runs on Stellar.
 
 ## How to run
 
-Open `index.html` in a browser, or visit the Vercel deployment.
+Open `index.html` in a browser, or visit https://orbitgrade.vercel.app
 
 ## Submission checklist (from the hackathon page)
 
-- [ ] Open-source repository link
+- [x] Open-source repository link
 - [ ] Project runs on Stellar
 - [ ] Clear run instructions
 - [ ] Demo video (optional, but helpful)
