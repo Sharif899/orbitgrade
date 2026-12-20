@@ -58,6 +58,13 @@ Second tool security review: Codex and Copilot reviewed the code. A real incompl
 
 Testnet only, and testnet XLM has no monetary value. The deterministic rubric proves format, grounding, refusal and number behaviour. It does not prove open ended answer quality. Replay protection in this browser build uses local storage, so a production seller needs a shared store with atomic claims before real money. Pre existing work disclosure: evaluation methodology reuses ideas from Sherif evalforge work and the payment pattern follows his evalscore work. All OrbitGrade code was written during this hackathon.
 
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, test, and pull request guidance, and follow the [Code of Conduct](CODE_OF_CONDUCT.md). Use the issue templates for bug reports and feature requests, and report security problems privately as described in [SECURITY.md](SECURITY.md). Notable changes are recorded in [CHANGELOG.md](CHANGELOG.md).
+
+Continuous integration runs `npm test` (24 tests) on every push to `main` and every pull request: [![CI](https://github.com/Sharif899/orbitgrade/actions/workflows/ci.yml/badge.svg)](https://github.com/Sharif899/orbitgrade/actions/workflows/ci.yml)
+
 ## Licence
 
 MIT.
